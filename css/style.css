@@ -2976,6 +2976,7 @@ nav ul#nav-list li ul li a:hover {
     width: 100%;
     height: 100dvh;
     height: 100vh;
+    min-height: 700px; /* en pantallas bajas las fotos no se pisan */
     margin-left: 0;
     margin-bottom: 150px;
     overflow: hidden;
@@ -2996,6 +2997,7 @@ nav ul#nav-list li ul li a:hover {
 }
 
 .team-photo:hover {
+    z-index: 10; /* la herramienta queda por encima de las otras fotos */
     transform: scale(1.08) translateY(-10px);
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
 }
@@ -3167,8 +3169,8 @@ nav ul#nav-list li ul li a:hover {
 /* Posiciones aleatorias para cada foto */
 .team-photo-1 {
     top: 10%;
-    left: 50%;
-    transform: translateX(-50%) rotate(-12deg);
+    left: calc(50% - 90px);
+    transform: rotate(-12deg);
 }
 
 .team-photo-2 {
@@ -3185,7 +3187,7 @@ nav ul#nav-list li ul li a:hover {
 
 .team-photo-4 {
     top: 20%;
-    right: 8%;
+    right: 11%;
     transform: rotate(14deg);
 }
 
@@ -3334,8 +3336,7 @@ nav ul#nav-list li ul li a:hover {
 
     .team-photo-1 {
         top: 15%;
-        left: 50%;
-        transform: translateX(-50%) rotate(-12deg);
+        left: calc(50% - 70px);
     }
 
     .team-photo-2 {
@@ -3382,11 +3383,13 @@ nav ul#nav-list li ul li a:hover {
         width: 100%;
         height: 100dvh;
         height: 100vh;
+        min-height: 820px; /* deja sitio bajo cada foto para su herramienta */
     }
 
     .team-photo-1 {
-        top: 48%;
-        left: 60%;
+        top: 39%;
+        left: auto;
+        right: 10%;
     }
 
     .team-photo-2 {
@@ -3395,24 +3398,23 @@ nav ul#nav-list li ul li a:hover {
     }
 
     .team-photo-3 {
-        top: 55%;
-        left: 8%;
+        top: 52%;
+        left: 6%;
     }
 
     .team-photo-4 {
-        top: 18%;
+        top: 7%;
         right: 5%;
     }
 
     .team-photo-5 {
-        top: 60%;
-        right: 8%;
+        top: 70%;
+        right: 7%;
     }
 
     .team-photo-6 {
-        top: 10%;
-        left: 5%;
-
+        top: 3%;
+        left: 7%;
     }
 
     .team-description {
@@ -3437,9 +3439,11 @@ nav ul#nav-list li ul li a:hover {
         width: 95px;
     }
 
+    /* En móvil Jordi y Abril intercambian columna respecto a tablet */
     .team-photo-1 {
-        top: 8%;
-        left:10%;
+        top: 3%;
+        left: 7%;
+        right: auto;
     }
 
     .team-photo-2 {
@@ -3447,24 +3451,10 @@ nav ul#nav-list li ul li a:hover {
         left: 52%;
     }
 
-    .team-photo-3 {
-        top: 58%;
-        left: 5%;
-    }
-
-    .team-photo-4 {
-        top: 15%;
-        right: 3%;
-    }
-
-    .team-photo-5 {
-        top: 63%;
-        right: 15%;
-    }
-
     .team-photo-6 {
-        top: 40%;
-        left: 60%;
+        top: 39%;
+        left: auto;
+        right: 10%;
     }
 
     .team-spotlight-hint p {
