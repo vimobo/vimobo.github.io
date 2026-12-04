@@ -93,6 +93,10 @@
       }
     }
     </script>
+    <!-- Pantalla de carga: tapa la página hasta que la intro y el resto estén listos -->
+    <link rel="preload" as="image" href="./src/intro/frame-1.webp">
+    <script src="./js/intro-loader.js"></script>
+    <noscript><style>#intro { display: none; }</style></noscript>
 </head>
 
 <body>
@@ -139,7 +143,7 @@
 
     <main>
         <div id="intro" class="intro">
-            <video id="introVideo" class="video-bg" autoplay muted playsinline>
+            <video id="introVideo" class="video-bg" muted playsinline preload="none">
                 <source src="./src/14844950_1920_1080_30fps.mp4" type="video/mp4">
             </video>
         </div>
